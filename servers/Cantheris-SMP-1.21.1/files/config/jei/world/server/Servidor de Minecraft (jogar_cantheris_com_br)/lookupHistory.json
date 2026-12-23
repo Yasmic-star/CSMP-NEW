@@ -1,0 +1,13 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"supplementaries:redstone_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chipped:mason_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chipped:thick_inlayed_mossy_cobblestone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"another_furniture:spruce_shutter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"kaleidoscope_tavern:sherry","components":"{\"kaleidoscope_tavern:brew_level\":6}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"pastel:buffer_node"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"pastel:titration_barrel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"pastel:dragonrending_pickaxe","components":"{\"minecraft:enchantments\":{levels:{\"pastel:razing\":3}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"pastel:nightfalls_blade"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"pastel:dreamflayer"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]
