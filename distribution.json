@@ -11,7 +11,7 @@
       "id": "Cantheris-SMP-1.21.1",
       "name": "Cantheris-SMP (Minecraft 1.21.1)",
       "description": "Cantheris-SMP Running Minecraft 1.21.1 (NeoForge 21.1.268)",
-      "icon": null,
+      "icon": "https://media.discordapp.net/attachments/1414917116678770771/1585213721154682963/Loading2.png?ex=6b2cd8d2&is=6b2b8752&hm=35b4ead73d5180fc12408211c23a4b4a6c8f2a3398ac60afd7197da299d062f7&format=webp&quality=lossless",
       "version": "1.0.0",
       "address": "jogar.cantheris.com.br:25565",
       "minecraftVersion": "1.21.1",
